@@ -1,0 +1,30 @@
+background = #0d0d12
+foreground = #ececf1
+
+background-opacity = 1
+#background-blur = true
+
+background-image = $HOME/.config/ghostty/themes/img/nightynight.png
+background-image-fit = cover
+
+cursor-color = #ffffff
+cursor-text = #0d0d12
+selection-background = #2a3f6b
+selection-foreground = #ffffff
+
+palette = 0=#15151c
+palette = 1=#ff3b4e
+palette = 2=#2bff7a
+palette = 3=#ffd52b
+palette = 4=#3b82ff
+palette = 5=#ff3bf0
+palette = 6=#2bf0ff
+palette = 7=#d0d0d8
+palette = 8=#5c5c6b
+palette = 9=#ff6b78
+palette = 10=#5bffa0
+palette = 11=#ffe55b
+palette = 12=#6b9fff
+palette = 13=#ff6bf5
+palette = 14=#5bf5ff
+palette = 15=#ffffff
