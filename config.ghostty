@@ -1,1 +1,6 @@
+config-file = keybinds/keybinds.ghostty
+
+window-decoration = none
+window-show-tab-bar = auto
+
 theme = dark:mlom-dark,light:mlom-light

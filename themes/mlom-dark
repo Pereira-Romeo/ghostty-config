@@ -4,7 +4,7 @@ foreground = #ececf1
 background-opacity = 1
 #background-blur = true
 
-background-image = $HOME/.config/ghostty/themes/img/nightynight.png
+background-image = ~/.config/ghostty/themes/img/nightynight.png
 background-image-fit = cover
 
 cursor-color = #ffffff

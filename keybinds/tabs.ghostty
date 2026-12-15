@@ -1,0 +1,13 @@
+#all keybinds related to tabs
+
+#move to pane
+keybind = alt+numpad_7=previous_tab
+keybind = alt+numpad_9=next_tab
+
+#creating
+keybind = alt+numpad_add=new_tab
+
+#tab overview
+keybind = alt+numpad_5=toggle_tab_overview
+
+
